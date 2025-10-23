@@ -1,6 +1,6 @@
 contador = 1
 
-def incrementar():
+def incrementar(n):
     global contador
     contador += n
     print(f"COntador: {contador}")
